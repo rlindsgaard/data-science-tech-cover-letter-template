@@ -24,4 +24,8 @@ https://www.linkedin.com/in/timmy-l-chan/
                
 #### Last Updated: March 24th, 2022
 
+### GitHub Actions
+
+GitHub Actions builds `cover_letter.pdf` on pushes and pull requests and makes it available as a workflow artifact. Pushing a version tag beginning with `v` (for example, `v1.0.0`) also creates a GitHub release with the PDF attached.
+
 
